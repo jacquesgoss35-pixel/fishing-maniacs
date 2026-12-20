@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fishing Maniacs</title>
+<meta name="claude:search" content="Fishing Maniacs: a fishing guide and day-by-day calendar for the Mossel Bay and Kleinbrak coast, 20 December 2026 to 31 December 2027, plus knots, leaders and rigs, bait presentation, live bait, reading the water and catching your own bait. It shows tides, moon, sunrise and sunset, typical water temperatures, scored best and worst windows, baits by month and local spots for kob, spotted grunter, white steenbras, garrick and bronze bream. Month calendar, day plan with a tide chart, best-days list and a sortable spreadsheet view. Also known as a tide and fishing planner or solunar-style angling diary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a0834">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fishing Maniacs">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><a href="#home" data-tab="home" class="brandlogo" aria-label="Fishing Maniacs home"><img src="img/logo-sm.webp" width="179" height="180" alt=""></a><div class="brandtxt"><div class="edition">Mossel Bay &amp; Kleinbrak edition</div><h1>Fishing <span>Maniacs</span></h1><div class="tag">Catch more. Fish smarter.</div></div><a class="btn share-btn" href="#share" id="hdr-share">Share</a></div>
+    <div class="sub"><b>20 Dec 2026 to 31 Dec 2027</b> · South African time · kob, spotted grunter, white steenbras, garrick, bronze bream</div>
+    <div class="sub small">Moon, sun and tide cycle are calculated for each date. Tide times are modelled (about 30–45 min tolerance) and water temperatures are typical values. Read <a href="#notes" data-tab-link>Notes and rules</a> before you rely on them.</div>
+  </header>
+  <div id="spsel" class="seg" role="group" aria-label="Species"></div>
+  <div id="groups" class="seg groups" role="group" aria-label="Section group"></div>
+  <nav id="tabs" class="tabs" role="tablist" aria-label="Sections"></nav>
+  <main id="app"><div class="card">Loading tides and moon for 377 days.</div></main>
+</div>
+<script src="data.js"></script>
+<script src="guide.js"></script>
+<script src="conditions.js"></script>
+<script src="partners.js"></script>
+<script src="extras.js"></script>
+<script src="rivers.js"></script>
+<script src="fish.js"></script>
+<script src="share.js"></script>
+<script src="feedback.js"></script>
+<script src="pwa.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
