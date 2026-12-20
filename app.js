@@ -86,6 +86,10 @@
       const b = e.target.closest('[data-sp]'); if (!b) return;
       state.sp = b.dataset.sp; save(); render();
     });
+    $('#groups').addEventListener('click', e => {
+      const b = e.target.closest('[data-tab]'); if (!b) return;
+      go(b.dataset.tab);
+    });
     $('#tabs').addEventListener('click', e => {
       const b = e.target.closest('[data-tab]'); if (!b) return;
       go(b.dataset.tab);

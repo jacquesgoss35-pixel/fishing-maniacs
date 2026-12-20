@@ -1,5 +1,5 @@
 /* Offline cache for the app shell. Data and live API calls are never served stale. */
-const VERSION = 'mb-20261220111600';
+const VERSION = 'mb-20261220115159';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'data.js', 'guide.js', 'conditions.js', 'partners.js', 'extras.js', 'rivers.js', 'fish.js', 'share.js', 'feedback.js', 'pwa.js', 'days.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'img/logo.webp', 'img/logo-sm.webp', 'img/bg.jpg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
